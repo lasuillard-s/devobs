@@ -6,11 +6,11 @@
 
 CLI for obsessed developers.
 
-## ✨ Features
+## Features
 
 `devobs` aims to provide various development workflow automation tools, such as checking whether matching files exist or detecting changes in the target directory by comparing file hashes before and after running a command.
 
-## 🚀 How to use
+## How to use
 
 Recommended usage is via [pipx](https://pipx.pypa.io/stable/):
 
@@ -49,10 +49,10 @@ Options:
           Print version
 ```
 
-## 💖 Contributing
+## Contributing
 
 Please refer to [CONTRIBUTING.md](./CONTRIBUTING.md) for more information on how to contribute to this project.
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.
